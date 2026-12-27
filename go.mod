@@ -1,13 +1,13 @@
 module makarov.dev/bot
 
-go 1.26.0
+go 1.26.10
 
 require (
 	github.com/Nazgard/logruzio v0.0.0-20220129210513-edc31b132b6f
 	github.com/PuerkitoBio/goquery v1.13.0
 	github.com/antonfisher/nested-logrus-formatter v1.3.1
 	github.com/gempir/go-twitch-irc/v2 v2.8.1
-	github.com/gin-contrib/pprof v1.5.6
+	github.com/gin-contrib/pprof v1.5.9
 	github.com/gin-gonic/gin v1.12.0
 	github.com/go-telegram-bot-api/telegram-bot-api v4.6.4+incompatible
 	github.com/mattn/go-mastodon v0.0.13
@@ -19,8 +19,8 @@ require (
 	github.com/swaggo/swag v1.16.6
 	github.com/umputun/go-flags v1.5.1
 	go.mongodb.org/mongo-driver v1.17.10
-	golang.org/x/net v0.59.0
-	golang.org/x/text v0.42.0
+	golang.org/x/net v0.64.0
+	golang.org/x/text v0.44.0
 )
 
 require (
@@ -81,10 +81,10 @@ require (
 	go.uber.org/atomic v1.12.0 // indirect
 	go.yaml.in/yaml/v3 v3.0.5 // indirect
 	golang.org/x/arch v0.31.0 // indirect
-	golang.org/x/crypto v0.57.0 // indirect
-	golang.org/x/mod v0.41.0 // indirect
-	golang.org/x/sync v0.23.0 // indirect
-	golang.org/x/sys v0.48.0 // indirect
-	golang.org/x/tools v0.50.0 // indirect
+	golang.org/x/crypto v0.60.0 // indirect
+	golang.org/x/mod v0.42.0 // indirect
+	golang.org/x/sync v0.25.0 // indirect
+	golang.org/x/sys v0.50.0 // indirect
+	golang.org/x/tools v0.52.0 // indirect
 	google.golang.org/protobuf v1.36.12 // indirect
 )
